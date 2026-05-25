@@ -1,0 +1,22 @@
+time_min,aircraft_id,latitude,longitude,planned_latitude,planned_longitude,altitude_ft,ground_speed_kt,heading_deg,route_deviation_nm,vertical_speed_fpm,attitude_status,impact_flag,message_expected,message_received,message_delay_sec,comm_interval_sec,transponder_status,comm_channel_status,comm_integrity_status,health_signal
+0,FLARE-DEMO-01,2.745,101.71,2.745,101.71,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+1,FLARE-DEMO-01,2.763,101.72699999999999,2.763,101.72699999999999,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+2,FLARE-DEMO-01,2.781,101.744,2.781,101.744,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+3,FLARE-DEMO-01,2.799,101.761,2.799,101.761,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+4,FLARE-DEMO-01,2.817,101.77799999999999,2.817,101.77799999999999,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+5,FLARE-DEMO-01,2.835,101.79499999999999,2.835,101.79499999999999,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+6,FLARE-DEMO-01,2.853,101.812,2.853,101.812,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+7,FLARE-DEMO-01,2.871,101.829,2.871,101.829,35000,468,318,0.2,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+8,FLARE-DEMO-01,2.895,101.83999999999999,2.8890000000000002,101.84599999999999,35000,468,325,2.1,0,Normal,False,True,True,5,60,ON,Normal,Consistent,Nominal
+9,FLARE-DEMO-01,2.919,101.851,2.907,101.863,35000,468,325,3.2,0,Normal,False,True,True,100,100,ON,Delayed,Consistent,Nominal
+10,FLARE-DEMO-01,2.9429999999999996,101.862,2.925,101.88,35000,468,325,4.300000000000001,0,Normal,False,True,True,100,100,ON,Delayed,Consistent,Nominal
+11,FLARE-DEMO-01,2.967,101.87299999999999,2.943,101.89699999999999,35000,468,325,5.4,0,Normal,False,True,True,100,100,ON,Delayed,Consistent,Nominal
+12,FLARE-DEMO-01,2.9909999999999997,101.884,2.961,101.914,35000,468,325,6.5,0,Normal,False,True,False,999,999,ON,Missing,Inconsistent,Comms Degraded
+13,FLARE-DEMO-01,3.015,101.895,2.979,101.931,35000,468,325,7.6000000000000005,0,Normal,False,True,False,999,999,ON,Missing,Inconsistent,Comms Degraded
+14,FLARE-DEMO-01,3.0389999999999997,101.90599999999999,2.997,101.948,35000,468,325,8.700000000000001,0,Normal,False,True,False,999,999,INTERMITTENT,Missing,Inconsistent,Comms Degraded
+15,FLARE-DEMO-01,3.063,101.917,3.015,101.965,35000,468,325,9.8,0,Normal,False,True,False,999,999,INTERMITTENT,Missing,Inconsistent,Comms Degraded
+16,FLARE-DEMO-01,3.0869999999999997,101.928,3.033,101.982,35000,468,325,10.9,0,Normal,False,True,True,5,60,OFF,Normal,Consistent,Comms + Track Integrity Degraded
+17,FLARE-DEMO-01,3.111,101.939,3.051,101.999,35000,468,325,12.0,0,Normal,False,True,True,5,60,OFF,Normal,Consistent,Comms + Track Integrity Degraded
+18,FLARE-DEMO-01,3.135,101.94999999999999,3.069,102.01599999999999,35000,468,325,13.100000000000001,0,Normal,False,True,True,5,60,OFF,Normal,Consistent,Comms + Track Integrity Degraded
+19,FLARE-DEMO-01,3.1590000000000003,101.961,3.087,102.033,35000,468,325,14.0,0,Normal,False,True,True,5,60,OFF,Normal,Consistent,Comms + Track Integrity Degraded
+20,FLARE-DEMO-01,3.183,101.972,3.105,102.05,35000,468,325,14.0,0,Normal,False,True,True,5,60,OFF,Normal,Consistent,Comms + Track Integrity Degraded
